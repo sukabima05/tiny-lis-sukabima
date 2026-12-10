@@ -1,1 +1,1 @@
-![](https://img.shields.io/badge/py-3-blue)![](https://img.shields.io/badge/MIT-license-blue)![](https://img.shields.io/badge/LIS-golf-blue)
+![](https://shields.io/badge/-py-red)![](https://shields.io/badge/-MIT-red)![](https://shields.io/badge/-LIS-red)
